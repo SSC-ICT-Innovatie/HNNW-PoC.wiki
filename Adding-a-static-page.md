@@ -38,6 +38,18 @@ And place whatever content you want in there. You can extend a template and incl
 
 Laravel comes with the Blade templating system out of the box, and if you wan't to make use of that you'll have to prepend the extension with ```.blade``` like shown in the example above.
 
+### Linking to routes
+
+Remember the ```->name('');``` you declared in the route? You can use that to link to your endpoints within the views.
+For example: ```<a href="{{ route('static-page') }}">Static page!</a>```.
+
 ### Package routes
 
 Laravel packages are basically the same as a regular laravel application. They (should) have a similar directory structure and files. So whether you created your route/ctrl/views in the laravel app itself or in a package, it's all  the same in the end.
+
+### Checklist
+
+- [] Create route (endpoint)
+- [] Create controller
+- [] Create view
+- [] Create link somewhere
