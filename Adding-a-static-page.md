@@ -49,7 +49,7 @@ Laravel packages are basically the same as a regular laravel application. They (
 
 ### Checklist
 
-- [] Create route (endpoint)
-- [] Create controller
-- [] Create view
-- [] Create link somewhere
+- [ ] Create route (endpoint)
+- [ ] Create controller
+- [ ] Create view
+- [ ] Create link somewhere
